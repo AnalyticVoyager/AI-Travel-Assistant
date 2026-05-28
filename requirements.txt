@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+openai
+streamlit
+pandas
+requests
+python-dotenv
